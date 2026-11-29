@@ -7,6 +7,7 @@ name = "packrat"
 version = "3.4.4"
 description = "Browse, download and organize images from many sites (Grabber's sources), plus a complete e6ai / e621 archive"
 requires-python = ">=3.11"
+license = {text = "MIT"}
 dependencies = [
     "requests>=2.25",
     "dukpy>=0.6",            # runs the site sources (Grabber's JavaScript models) and JavaScript file names

@@ -39,6 +39,7 @@ else
 fi
 
 ln -s /Applications "$scratch/stage/Applications"
+cp LICENSE "$scratch/stage/LICENSE.txt"
 dmg="$scratch/Packrat-macOS.dmg"
 hdiutil create -quiet -volname Packrat -srcfolder "$scratch/stage" -fs HFS+ -format UDZO "$dmg"
 if ! "$check_only"; then

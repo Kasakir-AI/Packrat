@@ -80,6 +80,7 @@ jobs:
         run: |
           Copy-Item -Recurse docs app\dist\Packrat\docs
           Copy-Item "START HERE - README.txt" app\dist\Packrat\
+          Copy-Item LICENSE app\dist\Packrat\
           New-Item -ItemType Directory -Force out\exe | Out-Null
           Move-Item app\dist\Packrat out\exe\Packrat
       - name: Test the built program (commands)

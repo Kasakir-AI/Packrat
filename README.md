@@ -108,5 +108,6 @@ All sponsors: [SPONSORS.md](https://github.com/Kasakir-AI/.github/blob/main/SPON
 ## More
 
 - [Manual](docs/README.md) - [Site archive manual](docs/SITE-ARCHIVE.md) - [Change log](docs/CHANGELOG.md)
-- The site sources come from Grabber by Bionus (Apache License 2.0); the license text is in `app/packrat/sources/`.
+- Packrat is MIT-licensed, see [LICENSE](LICENSE). The site sources come from Grabber by Bionus and keep their
+  Apache License 2.0; its text is in `app/packrat/sources/`.
 - This project was called e6ai-archiver until version 3.0. Old archives and settings are picked up automatically.

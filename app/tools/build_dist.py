@@ -17,7 +17,7 @@ ROOT = APP.parent
 SKIP_DIRS = {"__pycache__", ".pytest_cache", ".ruff_cache", "build", "dist", ".venv", "data", "downloads", "archive",
              ".git", ".github", "node_modules"}
 SKIP_SUFFIX = (".pyc", ".pyo", ".tmp")
-TOP_FILES = ("START HERE - README.txt", "Start Packrat.bat", "Start Packrat (classic window).bat", "Check Python.bat",
+TOP_FILES = ("LICENSE", "START HERE - README.txt", "Start Packrat.bat", "Start Packrat (classic window).bat", "Check Python.bat",
              "Start Packrat.command")
 
 
