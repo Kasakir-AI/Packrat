@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import logging
 import sys
+from urllib.parse import quote, quote_plus
 
 MASK = "***"
 _SECRETS: set[str] = set()
@@ -14,9 +15,13 @@ _SECRETS: set[str] = set()
 
 def register(secret: str | None) -> None:
     """Remember a secret so redact() masks it. Very short values are ignored (they would mask
-    ordinary words); e6ai API keys are 24 characters."""
+    ordinary words); e6ai API keys are 24 characters.
+
+    Login fields travel in request URLs percent-encoded (password=p%40ss), and requests puts the
+    URL in its error messages, so the encoded spellings are masked too."""
     if secret and len(secret.strip()) >= 6:
-        _SECRETS.add(secret.strip())
+        s = secret.strip()
+        _SECRETS.update({s, quote(s, safe=""), quote(s), quote_plus(s)})
 
 
 def forget_all() -> None:
